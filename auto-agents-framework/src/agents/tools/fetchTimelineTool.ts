@@ -27,7 +27,6 @@ export const createFetchTimelineTool = (twitterApi: TwitterApi) =>
         logger.error('Error in fetchTimelineTool:', error);
         return {
           tweets: [],
-          lastProcessedId: null,
         };
       }
     },
